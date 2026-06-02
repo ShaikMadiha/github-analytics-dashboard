@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Intelligence</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+
+<body>
+
+    <div class="topbar">
+
+        <div class="toggle">
+            <input type="checkbox" id="themeToggle">
+            <label for="themeToggle"></label>
+        </div>
+    
+    </div>
+
+<div class="hero">
+    <h1>GitHub Analytic Dashboard</h1>
+    <p>Analyze repositories, compare performance, and understand open-source activity in seconds.</p>
+</div>
+
+<!-- ANALYZE -->
+<div class="search-box">
+    <div class="input-wrapper">
+        <input id="repoInput" placeholder="microsoft/vscode">
+        <span class="clear" data-target="repoInput">✖</span>
+    </div>
+    <button style="width: 100px; border-radius: 8px; " id="searchBtn">Analyze</button>
+</div>
+
+<!-- COMPARE -->
+<div class="compare-box">
+
+    <div class="input-wrapper">
+        <input id="repo1" placeholder="repo 1">
+        <span class="clear"data-target="repo1">✖</span>
+    </div>
+
+    <div class="input-wrapper">
+        <input id="repo2" placeholder="repo 2">
+        <span class="clear" data-target="repo2">✖</span>
+    </div>
+
+    <button id="compareBtn" style="width: 100px; border-radius: 8px; ">Compare</button>
+</div>
+
+<div id="dashboard"></div>
+
+
+<script src="app.js"></script>
+</body>
+</html>

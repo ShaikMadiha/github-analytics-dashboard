@@ -1,0 +1,266 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI;
+    background:#f5f7fb;
+    color:#111;
+    padding-top:80px;
+    transition:0.3s;
+}
+
+
+
+/* HERO CENTER FIX */
+.hero{
+    text-align:center;
+    margin:5px 0;
+}
+.hero h1{
+    font-size:28px;
+    font-weight:700;
+}
+
+/* INPUT WRAPPER */
+.input-wrapper{
+    position:relative;
+    display:inline-block;
+}
+
+/* CLEAR BUTTON */
+.clear{
+    position:absolute;
+    right:10px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#888;
+    visibility: hidden; 
+    
+
+}
+.input-wrapper:hover .clear {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* INPUT LAYOUT */
+.search-box,
+.compare-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:15px;
+}
+.search-box{
+    margin-top:50px;
+}
+
+.compare-box{
+    margin-top:20px;
+}
+
+input{
+    padding:12px;
+    width:350px;
+    border:none;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    height: 50px;
+    
+}
+
+/* BUTTON */
+button{
+    padding:10px 14px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+   
+}
+
+/* DASHBOARD */
+#dashboard{
+    width:90%;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+}
+
+/* STATS */
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4, 200px);
+    gap:25px;
+   
+}
+
+.card{
+    background:white;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    
+}
+.cards{
+    border-radius:12px;
+    text-align:center;
+    position: absolute;
+    left:44%;
+    top:50%;
+}
+.card-contri{
+    margin-bottom:50px;
+    background:white;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+}
+
+/* GRAPH FIX (IMPORTANT) */
+#chart{
+    width:500px;
+    height:400px;
+    margin: 20px auto 40px auto;  
+      /* ✅ rounded corners */
+         /* keeps chart inside rounded box */
+    background:white;     /* clean look */
+   
+    padding-top:20px;
+}
+body.dark #chart{
+    background:#1e293b;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+    margin-bottom:20px;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#f1f5f9;
+}
+
+/* BACK BUTTON */
+.back-btn{
+    margin:5px;
+    padding:8px 12px;
+    background:#111827;
+}
+
+/* DARK MODE */
+body.dark{
+    background:#0f172a;
+    color:white;
+}
+
+body.dark .card,
+body.dark input{
+    background:#1e293b;
+    color:white;
+}
+
+body.dark th{
+    background:#0f172a;
+    color:white;
+}
+.charts-row{
+    display:flex;
+    gap:20px;
+    width:100%;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+
+.chart-box{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    flex:1;
+    min-width:400px;
+}
+
+body.dark .chart-box{
+    background:#1e293b;
+}
+
+.chart-box h3{
+    text-align:center;
+    margin-bottom:10px;
+}
+.chart-box h3{
+    color:black;
+    text-align:center;
+}
+
+body.dark .chart-box h3{
+    color:white;
+}
+.toggle input{
+    display:none;
+}
+
+.toggle label{
+    width:60px;
+    height:30px;
+    background:#cbd5e1;
+    border-radius:30px;
+    display:block;
+    position:relative;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.toggle label::after{
+    content:"☀️";
+    width:24px;
+    height:24px;
+    background:white;
+    border-radius:50%;
+    position:absolute;
+    top:3px;
+    left:3px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:.3s;
+    font-size:12px;
+}
+
+.toggle input:checked + label{
+    background:#334155;
+}
+
+.toggle input:checked + label::after{
+    content:"🌙";
+    transform:translateX(30px);
+}
+.topbar{
+    position:fixed;
+    top:15px;
+    right:10px;
+    z-index:1000;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
