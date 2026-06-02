@@ -36,7 +36,8 @@ A powerful full-stack web application that analyzes GitHub repositories and prov
 
 📂 Project Structure
 
- github-analytics-dashboard/
+```bash
+github-analytics-dashboard/
 │
 ├── app/
 │   ├── main.py
